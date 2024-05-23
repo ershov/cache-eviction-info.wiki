@@ -9,10 +9,14 @@
 | **CLOCK**<BR>Second Chance | Uses a circular buffer to manage pages, giving each page a second chance before eviction. | [Link](https://en.wikipedia.org/wiki/Page_replacement_algorithm#Clock)
 | **Double Clock** | An extension of the CLOCK algorithm with two clock hands for improved performance. | [Link](https://en.wikipedia.org/wiki/Page_replacement_algorithm#Clock_pro)
 | **n-bit clock** | Enhances the CLOCK algorithm by using multiple reference bits. | [Link](https://en.wikipedia.org/wiki/Page_replacement_algorithm#N-bit_clock)
+| **LP-FIFO**<BR>Least Priority FIFO | Combines FIFO with priority levels to manage cache entries.
+| **QD-LP-FIFO**<BR>Queue and Priority-Based FIFO | Enhances LP-FIFO with additional queue management for better performance.
+| **S3FIFO** | An advanced FIFO variant with additional sampling strategies.
 |<h3><BR>Frequency-Based<BR>Policies<BR></h3>
 | **LFU**<BR>Least Frequently Used | Evicts the least frequently accessed item. | [Link](https://en.wikipedia.org/wiki/Cache_replacement_policies#LFU)
 | **TinyLFU** | An optimized version of LFU for small cache sizes.
 | **W-TinyLFU** | A weighted version of TinyLFU for better performance.
+| **W-TinyLFU-S**<BR>TinyLFU with Segmentation | Combines TinyLFU with segmentation to improve performance in specific workload scenarios.
 |<h3><BR>Recency-Based<BR>Policies<BR></h3>
 | **LRU**<BR>Least Recently Used | Evicts the least recently accessed item first. | [Link](https://en.wikipedia.org/wiki/Cache_replacement_policies#LRU)
 | **Segmented LRU** | Divides the cache into segments to optimize replacement decisions. | [Link](https://en.wikipedia.org/wiki/Cache_replacement_policies#Segmented_LRU)
@@ -34,18 +38,13 @@
 |<h3><BR>Hierarchical and Segmented<BR>Policies<BR></h3>
 | **SLRU**<BR>Segmented LRU | A variant of LRU that segments the cache for better performance. | [Link](https://en.wikipedia.org/wiki/Cache_replacement_policies#SLRU)
 | **MQ**<BR>Multi-Queue | Maintains multiple queues to manage cache entries based on access patterns.
-| **S3FIFO** | An advanced FIFO variant with additional sampling strategies.
 | **CACHEUS** | A hierarchical web cache architecture designed to minimize latency.
 |<h3><BR>Energy Efficient<BR>Policies<BR></h3>
 | **EE-LRU**<BR>Energy Efficient LRU | Optimizes LRU for energy efficiency in cache replacement.
 |<h3><BR>Specialized Policies<BR></h3>
 | **FRD**<BR>Filtering-based Buffer Cache | Aims to improve buffer cache performance by filtering data based on access patterns.
-| **LP-FIFO**<BR>Least Priority FIFO | Combines FIFO with priority levels to manage cache entries.
-| **QD-LP-FIFO**<BR>Queue and Priority-Based FIFO | Enhances LP-FIFO with additional queue management for better performance.
 | **LIRS**<BR>Low Inter-reference Recency Set | Improves cache hit rates by managing inter-reference recency.
 | **LIRS2** | An enhanced version of LIRS for better performance.
-| **LRFU**<BR>Least Recently/Frequently Used | Combines LRU and LFU to balance recency and frequency.
-| **TinyLFU with Segmentation**<BR>W-TinyLFU-S | Combines TinyLFU with segmentation to improve performance in specific workload scenarios.
 | **ARC++** | An enhanced version of ARC with additional adaptive mechanisms.
 | **MicroARC** | A micro-optimized version of ARC designed for smaller cache sizes.
 | **Sampled** | Uses sampling techniques to improve cache eviction decisions.
