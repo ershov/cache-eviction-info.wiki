@@ -63,4 +63,4 @@
 * https://github.com/memcached/memcached/pull/97
 * https://flak.tedunangst.com/post/2Q-buffer-cache-algorithm
 * Cache simulator: https://github.com/cacheMon/libCacheSim
-* [A Buffer Cache Design for Global Ordering and Parallel Processing in the WAFL File System](https://drive.google.com/file/d/1TQvogbONY-QUhrp9Ztom-lB6VjJiyFc7/view)
+* [A Buffer Cache Design for Global Ordering and Parallel Processing in the WAFL File System (pdf)](https://drive.google.com/file/d/1TQvogbONY-QUhrp9Ztom-lB6VjJiyFc7/view)
