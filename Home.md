@@ -58,9 +58,9 @@
 
 * https://s3fifo.com/
 * https://s3fifo.com/blog/2023/06/01/fifo-is-better-than-lru-the-power-of-lazy-promotion-and-quick-demotion/
-* https://github.com/ben-manes/caffeine/wiki/Efficiency
+* Caffeine comparison of algorithms: https://github.com/ben-manes/caffeine/wiki/Efficiency
 * https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/adaptive/ArcPolicy.java (and other files in this and adjacent directories)
 * https://github.com/memcached/memcached/pull/97
 * https://flak.tedunangst.com/post/2Q-buffer-cache-algorithm
-* https://github.com/cacheMon/libCacheSim?tab=readme-ov-file
+* Cache simulator: https://github.com/cacheMon/libCacheSim
 * [A Buffer Cache Design for Global Ordering and Parallel Processing in the WAFL File System](https://drive.google.com/file/d/1TQvogbONY-QUhrp9Ztom-lB6VjJiyFc7/view)
