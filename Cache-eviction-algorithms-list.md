@@ -1,15 +1,5 @@
 # Cache eviction algorithms info
 
-## Links
-* https://s3fifo.com/
-* https://s3fifo.com/blog/2023/06/01/fifo-is-better-than-lru-the-power-of-lazy-promotion-and-quick-demotion/
-* https://github.com/ben-manes/caffeine/wiki/Efficiency
-* https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/adaptive/ArcPolicy.java (and other files in this and adjacent directories)
-* https://github.com/memcached/memcached/pull/97/files
-* https://flak.tedunangst.com/post/2Q-buffer-cache-algorithm
-* https://github.com/cacheMon/libCacheSim?tab=readme-ov-file
-* [A Buffer Cache Design for Global Ordering and Parallel Processing in the WAFL File System](https://drive.google.com/file/d/1TQvogbONY-QUhrp9Ztom-lB6VjJiyFc7/view)
-
 ## Cache eviction algorithms list
 
 ### Simple Eviction Policies
@@ -147,3 +137,14 @@
 * **Belady’s Algorithm (Optimal Page Replacement)**:
     - An ideal algorithm that evicts the page that will not be used for the longest period of time in the future.
     - [Detailed Description](https://en.wikipedia.org/wiki/Belady%27s_minimal_page_replacement_policy)
+
+## Links
+
+* https://s3fifo.com/
+* https://s3fifo.com/blog/2023/06/01/fifo-is-better-than-lru-the-power-of-lazy-promotion-and-quick-demotion/
+* https://github.com/ben-manes/caffeine/wiki/Efficiency
+* https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/adaptive/ArcPolicy.java (and other files in this and adjacent directories)
+* https://github.com/memcached/memcached/pull/97/files
+* https://flak.tedunangst.com/post/2Q-buffer-cache-algorithm
+* https://github.com/cacheMon/libCacheSim?tab=readme-ov-file
+* [A Buffer Cache Design for Global Ordering and Parallel Processing in the WAFL File System](https://drive.google.com/file/d/1TQvogbONY-QUhrp9Ztom-lB6VjJiyFc7/view)
