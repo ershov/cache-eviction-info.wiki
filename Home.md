@@ -27,7 +27,7 @@
 | **LRU-K** | A generalization of LRU that keeps track of the last K references to each item.
 | **LFUDA**<BR>Least Frequently Used with Dynamic Aging | Adjusts frequency counts over time to favor more recently used items. | <li>[wiki](https://en.wikipedia.org/wiki/Cache_replacement_policies#LFUDA)
 |<h3><BR>Adaptive and Learning-Based<BR>Policies<BR></h3>
-| **2Q**<BR>Two Queues | A two-level cache replacement algorithm to improve hit rates. | <li>[wiki](https://en.wikipedia.org/wiki/2Q)<li>[OpenBSD 2Q](https://flak.tedunangst.com/post/2Q-buffer-cache-algorithm)<li>[caffeine 2Q](https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/two_queue/TwoQueuePolicy.java#L29)<li>[caffeine TuQ](https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/two_queue/TuQueuePolicy.java#L31)
+| **2Q**<BR>Two Queues | A two-level cache replacement algorithm to improve hit rates. | <li>[wiki](https://en.wikipedia.org/wiki/2Q)<li>[OpenBSD 2Q](https://flak.tedunangst.com/post/2Q-buffer-cache-algorithm)<li>[memcached 2Q](https://github.com/memcached/memcached/pull/97)<li>[caffeine 2Q](https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/two_queue/TwoQueuePolicy.java#L29)<li>[caffeine TuQ](https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/two_queue/TuQueuePolicy.java#L31)
 | **Quadruply-segmented LRU** | | <li>[caffeine](https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/linked/S4LruPolicy.java#L38)
 | **SIEVE** | A low overhead cache replacement algorithm. | <li>[caffeine](https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/linked/SievePolicy.java#L33)
 | **ARC**<BR>Adaptive Replacement Cache | Balances between recency and frequency by maintaining two lists for recent and frequently accessed items. | <li>[wiki](https://en.wikipedia.org/wiki/Adaptive_replacement_cache)<li>[caffeine](https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/adaptive/ArcPolicy.java#L31)
@@ -60,7 +60,7 @@
 * https://s3fifo.com/blog/2023/06/01/fifo-is-better-than-lru-the-power-of-lazy-promotion-and-quick-demotion/
 * https://github.com/ben-manes/caffeine/wiki/Efficiency
 * https://github.com/ben-manes/caffeine/blob/master/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy/adaptive/ArcPolicy.java (and other files in this and adjacent directories)
-* https://github.com/memcached/memcached/pull/97/files
+* https://github.com/memcached/memcached/pull/97
 * https://flak.tedunangst.com/post/2Q-buffer-cache-algorithm
 * https://github.com/cacheMon/libCacheSim?tab=readme-ov-file
 * [A Buffer Cache Design for Global Ordering and Parallel Processing in the WAFL File System](https://drive.google.com/file/d/1TQvogbONY-QUhrp9Ztom-lB6VjJiyFc7/view)
